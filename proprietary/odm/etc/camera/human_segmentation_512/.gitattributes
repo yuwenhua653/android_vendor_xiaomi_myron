@@ -1,0 +1,4 @@
+
+# Vendor export: portable Git LFS storage rules
+"/.gitattributes" -filter -diff -merge -text -working-tree-encoding
+"/lm_human_segmentation_512_model" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding

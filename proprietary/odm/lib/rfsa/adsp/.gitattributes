@@ -1,0 +1,4 @@
+
+# Vendor export: portable Git LFS storage rules
+"/.gitattributes" -filter -diff -merge -text -working-tree-encoding
+"/libmialgo_ai_process_ops_cdsp_skel.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding

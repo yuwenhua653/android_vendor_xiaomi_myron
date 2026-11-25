@@ -1,0 +1,9 @@
+
+# Vendor export: portable Git LFS storage rules
+"/.gitattributes" -filter -diff -merge -text -working-tree-encoding
+"/asd_scene_model_model" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/scene_cls_concert_model" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/scene_cls_concert_nobody_model" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/scene_cls_inout_model" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/scene_cls_model" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/scene_cls_single_model" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding

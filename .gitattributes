@@ -1,0 +1,11 @@
+proprietary/odm/lib64/libarcsoft_turbo_fusion_mfnr.so filter=lfs diff=lfs merge=lfs -text
+proprietary/odm/lib64/libarcsoft_turbo_hdr_raw.so filter=lfs diff=lfs merge=lfs -text
+proprietary/odm/lib64/libarcsoft_raw_sr.so filter=lfs diff=lfs merge=lfs -text
+proprietary/odm/etc/camera/ellc.bin filter=lfs diff=lfs merge=lfs -text
+proprietary/odm/etc/camera/sd_unet.minn filter=lfs diff=lfs merge=lfs -text
+proprietary/odm/etc/camera/aisn.bin filter=lfs diff=lfs merge=lfs -text
+proprietary/odm/lib64/libxmi_slow_motion_mein.so filter=lfs diff=lfs merge=lfs -text
+
+# Vendor export: portable Git LFS storage rules
+"/.gitattributes" -filter -diff -merge -text -working-tree-encoding
+"/.yuzuli-vendor-export.json" -filter -diff -merge -text -working-tree-encoding

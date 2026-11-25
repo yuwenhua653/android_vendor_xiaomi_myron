@@ -1,0 +1,5 @@
+
+# Vendor export: portable Git LFS storage rules
+"/.gitattributes" -filter -diff -merge -text -working-tree-encoding
+"/com.qti.stats.awb.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/com.qti.stats.awbr.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding

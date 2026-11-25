@@ -1,0 +1,7 @@
+
+# Vendor export: portable Git LFS storage rules
+"/.gitattributes" -filter -diff -merge -text -working-tree-encoding
+"/camera.qcom.core.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/camera.qcom.sm8850.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/camera.qcom.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/com.qti.chi.override.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding

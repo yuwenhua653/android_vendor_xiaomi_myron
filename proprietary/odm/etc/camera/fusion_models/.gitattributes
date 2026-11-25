@@ -1,0 +1,5 @@
+
+# Vendor export: portable Git LFS storage rules
+"/.gitattributes" -filter -diff -merge -text -working-tree-encoding
+"/fusion_model" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/sg_cap_model" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding

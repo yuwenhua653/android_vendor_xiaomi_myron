@@ -1,0 +1,8 @@
+
+# Vendor export: portable Git LFS storage rules
+"/.gitattributes" -filter -diff -merge -text -working-tree-encoding
+"/Ext_AiOff_fixed.eai" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/Ext_fixed_v5.eai" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/model924_eai_int8_8850.eai" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/model9414_eai_int8_8850.eai" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/model_eai_int8_8850_970k_AIoff.eai" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding

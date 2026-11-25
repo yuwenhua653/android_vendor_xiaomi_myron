@@ -1,0 +1,9 @@
+
+# Vendor export: portable Git LFS storage rules
+"/.gitattributes" -filter -diff -merge -text -working-tree-encoding
+"/com.qti.tuned.myron_aac_ov50m_ultra_i.bin" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/com.qti.tuned.myron_aac_ovx9500_wide_ii.bin" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/com.qti.tuned.myron_aac_s5kjn5_tele_ii.bin" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/com.qti.tuned.myron_ofilm_ov32d40_front_i.bin" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/com.qti.tuned.myron_semco_s5kjn5_tele_i.bin" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/com.qti.tuned.myron_sunny_ovx9500_wide_i.bin" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding

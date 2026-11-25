@@ -1,0 +1,6 @@
+
+# Vendor export: portable Git LFS storage rules
+"/.gitattributes" -filter -diff -merge -text -working-tree-encoding
+"/libQnnHtpV81.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/libQnnHtpV81Skel.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/libSnpeHtpV81Skel.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding

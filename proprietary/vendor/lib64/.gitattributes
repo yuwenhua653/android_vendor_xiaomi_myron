@@ -1,0 +1,17 @@
+
+# Vendor export: portable Git LFS storage rules
+"/.gitattributes" -filter -diff -merge -text -working-tree-encoding
+"/libAF.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/libGenie.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/libPlatformValidatorShared.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/libSNPE.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/libSnpeHtpPrepare.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/libauto_focus_stark.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/libcamxhwlipedriver.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/libcamxofeswl.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/libchifeature2.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/libhwliqinterface2.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/libmicamera_hal_core.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/libnova.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/libopencv.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/libopencv3a.so" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding

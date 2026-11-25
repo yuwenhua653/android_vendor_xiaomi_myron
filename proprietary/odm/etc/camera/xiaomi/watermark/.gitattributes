@@ -1,0 +1,7 @@
+
+# Vendor export: portable Git LFS storage rules
+"/.gitattributes" -filter -diff -merge -text -working-tree-encoding
+"/MiSans-Demibold.ttf" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/MiSans-Medium.ttf" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/MiSans-Regular.ttf" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
+"/Noto-COLRv1-emojicompat.ttf" filter=lfs diff=lfs merge=lfs -text -working-tree-encoding
