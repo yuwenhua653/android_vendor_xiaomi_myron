@@ -899,6 +899,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/myron/proprietary/vendor/etc/displayconfig/common_multi_factor_thermal_brightness_control.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/common_multi_factor_thermal_brightness_control.xml \
     vendor/xiaomi/myron/proprietary/vendor/etc/displayconfig/display_id_4630946964337362323.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946964337362323.xml \
     vendor/xiaomi/myron/proprietary/vendor/etc/hrtf5c.bin:$(TARGET_COPY_OUT_VENDOR)/etc/hrtf5c.bin \
+    vendor/xiaomi/myron/proprietary/vendor/etc/thermal-map.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-map.conf \
+    vendor/xiaomi/myron/proprietary/vendor/etc/thermald-devices.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermald-devices.conf \
     vendor/xiaomi/myron/proprietary/vendor/etc/vibrator/effect_0.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/effect_0.bin \
     vendor/xiaomi/myron/proprietary/vendor/etc/vibrator/effect_1.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/effect_1.bin \
     vendor/xiaomi/myron/proprietary/vendor/etc/vibrator/effect_2.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/effect_2.bin \
