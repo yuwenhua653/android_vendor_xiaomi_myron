@@ -4,6 +4,9 @@
     "HighQualityQuickShotSupport":["0x343DFF7","0x343DFF7"],//[低端,高端]
     "QuickShotDelayTimeMask":"0x20802220A022022",
     "DSACDelayTimeMask":"0x202022202022000",
+    "HighTempDelayTimeMask":"0x22222A26A22266A",
+    "HighTempDelayTimeThres":48000,//48度以上拍照间隔控制1s，当dsac pending task count小于10拍照速度不影响
+    "HighTempMFNRThres":46000,//46度MFNR降帧到5帧
     //上述mask含义详见：https://xiaomi.f.mioffice.cn/docx/doxk4Q8hPhEZxf39m0KwV1uiiDc
     "DevCondition":{ //触发资源应急
         "PSIStressNum":30,
@@ -177,7 +180,7 @@
             "SupportAttachPreview":true,
             "QuickShotConfig"://触发条件
             {
-                "MaxMIVICount":[3,3],//后处理任务数
+                "MaxMIVICount":[2,2],//后处理任务数
                 "QuickShotTypeUpdate":
                 [
                     {
@@ -187,7 +190,7 @@
                         {
                             "DevVersion":2, //0低端 1高端  2无限制
                             "ConditionType":1,//或
-                            "ConditionInc":"0x04",// MihalMFNRFull （0100）
+                            "ConditionInc":"0x01",// MihalMFNRFull （0001）
                             "ConditionCam":2 // 0rear 1front 2无限制
                         }
                     },
@@ -244,7 +247,7 @@
             "SupportAnchorQuickview":true,
             "QuickShotConfig"://触发条件
             {
-                "MaxMIVICount":[3,3],//后处理任务数
+                "MaxMIVICount":[2,2],//后处理任务数
                 "QuickShotTypeUpdate":
                 [
                     {

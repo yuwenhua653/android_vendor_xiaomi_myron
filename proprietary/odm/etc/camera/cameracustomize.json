@@ -186,8 +186,7 @@
         {
             "ApkFunctionType":"GLVideoOptimization",
             "Mode": 1,
-            "ApkTable" :["com.whatsapp.voipcalling.VoipActivityV2",
-                         "com.whatsapp.calling.ui.VoipActivityV3"]
+            "ApkTable" :["com.whatsapp.voipcalling.VoipActivityV2"]
         },
         {
             "ApkFunctionType":"FaceUnlock",

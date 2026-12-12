@@ -955,6 +955,12 @@
       "USE_CODE_RATIO": {
           "ver": "2", "type": "flt", "data": "0"
       }
+    },
+    ".driverparams":{
+      "owner": "ak7323",
+      "LOG_LEVEL": {
+          "ver": "0", "type": "flt", "data": "0"
+      }
     }
   }
 }

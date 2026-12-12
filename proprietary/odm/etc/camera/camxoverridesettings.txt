@@ -6,30 +6,25 @@ multiCameraEnable=TRUE
 isPhyicalMultiCameraSupported=TRUE
 
 # Camera Log
-logInfoMask=0
-logWarningMask=0
-logConfigMask=0
-logVerboseMask=0
-logCoreCfgMask=0
-logRequestMapping=FALSE
-systemLogEnable=TRUE
-enableAsciiLogging=0
-enableTxtLogging=0
-enableBinaryLogging=0
-enableXiaomiBinLogging=0
+logInfoMask=0x1000E05029A
+chiLogInfoMask=0xF03FFF
+chiNodeLogInfoMask=0x40000000000
+logConfigMask=0x201009A
+enableTxtLogging=1
+enableXiaomiBinLogging=1
+enableBinaryConfigLogging=0
+xiaomiBinLogNumber=10
+offlineLogNumber=15
+xiaomiBinConfigLogNumber=5
+BinaryConfigFileSize=10
 offlineLoggerEnableBackupLog=FALSE
-numConsecutiveRecovery=10
-enableCameraCoreDumpBinary=FALSE
-enableCameraCoreDumpText=FALSE
-chiLogWarningMask=0
-chiLogCoreCfgMask=0
-SDK_LOG_LEVEL=5
-raiserecoverysigabrt=FALSE
+raiserecoverysigabrt=TRUE
 enableSignal35Tombstone=FALSE
-chiNodeLogInfoMask=0
+SDK_LOG_LEVEL=4
+
 # CHI and CAMX Trace Config
-chiLogTraceMask=0
-traceGroupsEnable=0
+chiLogTraceMask=0x3FFF
+traceGroupsEnable=0x10000000000104C2
 enableDRQTrace=FALSE
 
 #WA for overflow while zooming
@@ -669,7 +664,7 @@ enableAISR=TRUE
 # Sign: 0=real 8K, 1=fake 8K
 # Size: 5=720P, 6=1080P, 8=4K, 3001=8K
 # Fps: 24=24fps, 30=30fps, 60=60fps, 120=120fps
-VideoSizeCustom=0@3001@30|0@8@60
+VideoSizeCustom=0@3001@30|0@8@60|0@8@120
 
 # Bokeh
 dualBokehPreview=FALSE

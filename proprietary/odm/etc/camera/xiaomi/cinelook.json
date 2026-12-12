@@ -8,8 +8,7 @@
                 "NodeProperty":[
                   {
                        "NodePropertyName":"NodeMask",
-                       "NodePropertyValue":6,
-                       "NodeConcurrencyThreadLimit":"3,3"
+                       "NodePropertyValue":4
                   }
                 ]
             },

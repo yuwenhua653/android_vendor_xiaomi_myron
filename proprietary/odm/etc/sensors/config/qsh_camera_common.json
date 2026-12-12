@@ -279,7 +279,7 @@
           "comments": "Tiktok code detection pre-sigmoid threshold; detected if confidence > threshold; ; lower threshold => higher detection chance, also increases false positives"
         },
         "is_island":{"type": "int", "ver": "0",
-          "data": "1",
+          "data": "0",
           "comments": "Whether or not the QR/Barcode model is expected to run in island mode"
         },
         "is_used":{"type": "int", "ver": "0",
